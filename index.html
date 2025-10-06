@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Селезнев А.Д.</title>
+  <style>
+    .responsive-image {
+      width: 25%;
+      height: auto; 
+    }
+    
+    header {
+      background: #005baa;
+      color: white;
+      padding: 15px 0;
+      border-bottom: 3px solid #ffd200;
+    }
+    
+    .header-table {
+      width: 100%;
+      border-collapse: collapse;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    
+    .logo-cell {
+      width: 120px;
+      padding: 10px;
+      vertical-align: middle;
+    }
+    
+    .logo-cell img {
+      height: 80px;
+    }
+    
+    .site-title {
+      text-align: center;
+      padding: 15px;
+      font-size: 1.8em;
+      font-weight: bold;
+      color: white;
+    }
+    
+    .menu-cell {
+      padding: 10px;
+      text-align: center;
+    }
+    
+    .menu-cell a {
+      color: white;
+      text-decoration: none;
+      padding: 8px 15px;
+      border-radius: 4px;
+      transition: background 0.3s;
+    }
+    
+    .menu-cell a:hover {
+      background: rgba(255,255,255,0.2);
+    }
+    
+    nav {
+      background: #003366;
+      padding: 10px 0;
+    }
+    
+    .nav-menu {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0;
+    }
+    
+    .nav-menu li {
+      margin: 0 15px;
+    }
+    
+    .nav-menu a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    
+    main {
+      max-width: 1200px;
+      margin: 20px auto;
+      padding: 0 20px;
+    }
+    
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 40px;
+    }
+    
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    
+    .footer-section {
+      flex: 1;
+      min-width: 250px;
+      margin: 10px;
+    }
+    
+    .contact-info {
+      text-align: left;
+    }
+    
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }
+    
+    table, th, td {
+      border: 1px solid #ddd;
+    }
+    
+    th, td {
+      padding: 12px;
+      text-align: left;
+    }
+    
+    th {
+      background-color: #f2f2f2;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <table class="header-table">
+      <tr>
+        <td rowspan="2" class="logo-cell">
+          <img src="img/KGU.png" alt="Логотип КубГУ">
+        </td>
+        <td class="menu-cell"><a href="https://www.kubsu.ru/ru/abiturient">Абитуриенту</a></td>
+        <td class="menu-cell"><a href="https://www.kubsu.ru/ru/student">Студенту</a></td>
+        <td class="menu-cell"><a href="https://www.kubsu.ru/ru/science">Наука</a></td>
+      </tr>
+      <tr>
+        <td colspan="3" class="site-title">Кубанский государственный университет</td>
+      </tr>
+    </table>
+  </header>
+
+  <nav>
+    <ul class="nav-menu">
+      <li><a href="https://www.kubsu.ru/ru/university">Университет</a></li>
+      <li><a href="https://www.kubsu.ru/ru/education">Образование</a></li>
+      <li><a href="https://www.kubsu.ru/ru/science">Наука и инновации</a></li>
+      <li><a href="https://www.kubsu.ru/ru/international">Международная деятельность</a></li>
+      <li><a href="https://www.kubsu.ru/ru/news">Новости</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Ссылки КубГУ</h1>
+    <ul>
+      <li><a href="http://kubsu.ru/">КубГУ (http)</a></li>
+      <li><a href="https://kubsu.ru/">КубГУ (https)</a></li>
+      <li><a href="https://kubsu.ru/"><img src="./img/image.jpg" alt="Главный корпус КубГУ" class="responsive-image"></a></li>
+      <li><a href="Catalog/second-page.html">Сокращённая внутренняя</a></li>
+      <li><a href="MainPage.html">Сокращённая главная</a></li>
+      <li><a href="#form">Ссылка на фрагмент текущей страницы</a></li>
+      <li><a href="https://www.kubsu.ru/ru/taxonomy/term/49?page=1&perpage=10&category=post">Ссылка с тремя параметрами</a></li>
+      <li><a href="https://www.kubsu.ru/ru/taxonomy/term/49?id=#zone-footer-wrapper">Ссылка с параметром id</a></li>
+      <li><a href="./MainPage.html">относительная ссылка в текущем каталоге</a></li>
+      <li><a href="./about/about.html">относительная ссылка в каталоге about</a></li>
+      <li><a href="./Catalog/third-page.html">На уровень выше</a></li>
+      <li><a href="./Catalog/catalog2/fourth-page.html">На два уровня выше</a></li>
+      <li>В тексте <a href="https://kubsu.ru/">ссылка на КубГУ</a> внутри абзаца.</li>
+      <li><a href="https://kubsu.ru/ru/university#history">Фрагмент страницы КубГУ (история)</a></li>
+            <li>
+                <img src="./img/image.jpg" alt="Пример карты" width="200px" height="150px" usemap="#map1">
+                <map name="map1">
+                    <area shape="rect" coords="0,0,100,150" href="https://kubsu.ru/" alt="Прямоугольная область">
+                    <area shape="circle" coords="200,75,50" href="https://example.com" alt="Круглая область">
+                </map>
+            </li>
+
+      <li><a href="">Пустой href</a></li>
+      <li><a>Без href</a></li>
+      <li><a href="https://kubsu.ru/" rel="nofollow">nofollow</a></li>
+      <li><a href="https://kubsu.ru/noindex.html" rel="noindex">noindex</a></li>
+      <li>
+        <ol>
+          <li><a href="http://kubsu.ru" title="Официальный сайт">Сайт КубГУ</a></li>
+          <li><a href="http://kubsu.ru/ru/abiturient" title="Для абитуриентов">Абитуриенту КубГУ</a></li>
+          <li><a href="http://kubsu.ru/ru/student" title="Для студентов">Студенту КубГУ</a></li>
+        </ol>
+      </li>
+      <li><a href="ftp://username:password@ftp.example.com/path/to/file.txt">Скачать файл</a></li>
+    </ul>
+
+    <h2>Факультеты КубГУ</h2>
+    <table>
+      <tr>
+        <th>Факультет</th>
+        <th>Декан</th>
+        <th>Контактный телефон</th>
+      </tr>
+      <tr>
+        <td>Факультет компьютерных технологий и прикладной математики</td>
+        <td>Иванов А.С.</td>
+        <td>+7 (861) 219-95-11</td>
+      </tr>
+      <tr>
+        <td>Филологический факультет</td>
+        <td>Петрова М.В.</td>
+        <td>+7 (861) 219-95-22</td>
+      </tr>
+      <tr>
+        <td>Юридический факультет</td>
+        <td>Сидоров П.К.</td>
+        <td>+7 (861) 219-95-33</td>
+      </tr>
+      <tr>
+        <td>Экономический факультет</td>
+        <td>Козлова Е.Л.</td>
+        <td>+7 (861) 219-95-44</td>
+      </tr>
+    </table>
+
+    <h2 id="form">Форма обратной связи</h2>
+    <form action="#" method="post">
+      <table>
+        <tr>
+          <td><label for="fio">ФИО</label></td>
+          <td><input type="text" id="fio" name="fio" required></td>
+        </tr>
+        <tr>
+          <td><label for="phone">Телефон</label></td>
+          <td><input type="tel" id="phone" name="phone" pattern="[0-9]+" required></td>
+        </tr>
+        <tr>
+          <td><label for="email">Email</label></td>
+          <td><input type="email" id="email" name="email" required></td>
+        </tr>
+        <tr>
+          <td><label for="bday">Дата рождения</label></td>
+          <td><input type="date" id="bday" name="bday" required></td>
+        </tr>
+        <tr>
+          <td>Пол</td>
+          <td>
+            <label><input type="radio" name="gender" value="m" required> Мужской</label>
+            <label><input type="radio" name="gender" value="f"> Женский</label>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="faculty">Факультет</label></td>
+          <td>
+            <select id="faculty" name="faculty" required>
+              <option value="">Выберите факультет</option>
+              <option>Факультет компьютерных технологий и прикладной математики</option>
+              <option>Филологический факультет</option>
+              <option>Юридический факультет</option>
+              <option>Экономический факультет</option>
+              <option>Биологический факультет</option>
+              <option>Химический факультет</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="langs">Любимый язык программирования</label></td>
+          <td>
+            <select id="langs" name="langs[]" multiple required>
+              <option>Pascal</option>
+              <option>C</option>
+              <option>C++</option>
+              <option>JavaScript</option>
+              <option>PHP</option>
+              <option>Python</option>
+              <option>Java</option>
+              <option>Haskell</option>
+              <option>Clojure</option>
+              <option>Prolog</option>
+              <option>Scala</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="bio">Биография</label></td>
+          <td><textarea id="bio" name="bio" rows="5" cols="40" required></textarea></td>
+        </tr>
+        <tr>
+          <td colspan="2"><label><input type="checkbox" name="agree" required> С контрактом ознакомлен</label></td>
+        </tr>
+        <tr>
+          <td colspan="2"><input type="submit" value="Отправить заявку"></td>
+        </tr>
+      </table>
+    </form>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section contact-info">
+        <h3>Контакты</h3>
+        <p>350040, г. Краснодар, ул. Ставропольская, 149</p>
+        <p>Приемная ректора: +7 (861) 219-95-30</p>
+        <p>Приемная комиссия: +7 (861) 219-95-68</p>
+        <p>Email: info@kubsu.ru</p>
+      </div>
+      <div class="footer-section">
+        <h3>Быстрые ссылки</h3>
+        <p><a href="https://www.kubsu.ru/ru/abiturient" style="color: white;">Абитуриенту</a></p>
+        <p><a href="https://www.kubsu.ru/ru/student" style="color: white;">Студенту</a></p>
+        <p><a href="https://www.kubsu.ru/ru/science" style="color: white;">Наука</a></p>
+      </div>
+    </div>
+    <p>© Кубанский государственный университет, 2023</p>
+  </footer>
+</body>
+</html>
